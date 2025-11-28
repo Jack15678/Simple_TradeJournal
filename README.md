@@ -1,5 +1,5 @@
 # 📈 Trade Journal (Local-First)
-
+![alt text](image.png)
 ## 📖 Introduction
 
 **Trade Journal** is a modern, privacy-focused trading log application built with **React**, **TypeScript**, and **Tailwind CSS**. 
